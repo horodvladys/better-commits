@@ -1,0 +1,10 @@
+.DS_Store
+node_modules
+/build
+/package
+/dist
+dist
+!.env.example
+.env
+.env.production
+.vercel
